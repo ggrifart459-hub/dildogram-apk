@@ -12,9 +12,9 @@ jobs:
         with:
           distribution: 'temurin'
           java-version: '21'
-      - name: Install dependencies and sync
+      - name: Install Capacitor and sync
         run: |
-          npm install
+          npm install @capacitor/core @capacitor/cli @capacitor/android
           npx cap sync android
       - name: Build Debug APK
         run: |
